@@ -1,0 +1,44 @@
+{
+"levels": [
+{
+"score": 1,
+"label": "Very Poor"
+},
+{
+"score": 2,
+"label": "Poor"
+},
+{
+"score": 3,
+"label": "Weak"
+},
+{
+"score": 4,
+"label": "Below Average"
+},
+{
+"score": 5,
+"label": "Average"
+},
+{
+"score": 6,
+"label": "Reliable and Productive"
+},
+{
+"score": 7,
+"label": "Strong Performer"
+},
+{
+"score": 8,
+"label": "Excellent"
+},
+{
+"score": 9,
+"label": "Outstanding"
+},
+{
+"score": 10,
+"label": "Exceptional"
+}
+]
+}
